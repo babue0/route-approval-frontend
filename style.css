@@ -1,0 +1,67 @@
+/* Fundo da página e fonte padrão */
+body {
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+/* Estilo moderno para os Cards (Caixinhas) */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Dá um destaque sutil pro card de Registrar Estudo */
+.card-highlight {
+  background: linear-gradient(to bottom right, #ffffff, #f8fbff);
+  border-left: 5px solid #0d6efd;
+}
+
+/* Deixa os botões mais arredondados */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Tabelas mais limpas */
+.table {
+  margin-top: 10px;
+}
+.table thead th {
+  border-bottom: 2px solid #e9ecef;
+  color: #6c757d;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+.table tbody td {
+  vertical-align: middle;
+  color: #495057;
+}
+
+/* Estilo da barra de progresso */
+.progress {
+  height: 18px;
+  border-radius: 10px;
+  background-color: #e9ecef;
+}
+.progress-bar {
+  font-size: 0.75rem;
+  font-weight: bold;
+  line-height: 18px;
+}
+
+/* Títulos das seções */
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #2b3445;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
